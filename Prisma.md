@@ -1,12 +1,12 @@
 If using Prisma with Supabase, I had to write like this.<br>
 <br>
-`
+
 shema.prisma <br>
 datasource db {<br>
   provider = "postgresql"<br>
   url      = env("DATABASE_URL")<br>
   directUrl = env("DIRECT_URL")<br>
-}<br>`
+}<br>
 <br>
 .env<br>
 DATABASE_URL=<br>
