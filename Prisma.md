@@ -1,14 +1,14 @@
-If using Prisma with Supabase, I had to write like this.
-
-shema.prisma 
-datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
-  directUrl = env("DIRECT_URL")
-}
-
-.env
-DATABASE_URL=
-DIRECT_URL=
-
+If using Prisma with Supabase, I had to write like this.<br>
+<br>
+shema.prisma <br>
+datasource db {<br>
+  provider = "postgresql"<br>
+  url      = env("DATABASE_URL")<br>
+  directUrl = env("DIRECT_URL")<br>
+}<br>
+<br>
+.env<br>
+DATABASE_URL=<br>
+DIRECT_URL=<br>
+<br>
 https://supabase.com/partners/integrations/prisma
