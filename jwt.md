@@ -1,0 +1,1 @@
+https://nextjs.org/docs/messages/node-module-in-edge-runtime
