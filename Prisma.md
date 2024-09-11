@@ -17,3 +17,6 @@ https://supabase.com/partners/integrations/prisma
 
 ## prepared statement issue
 https://github.com/prisma/prisma/issues/11643
+
+## use enum in where clause
+https://github.com/prisma/prisma/issues/14956
