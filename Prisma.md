@@ -20,3 +20,6 @@ https://github.com/prisma/prisma/issues/11643
 
 ## use enum in where clause
 https://github.com/prisma/prisma/issues/14956
+
+## Using variables
+https://www.prisma.io/docs/orm/prisma-client/using-raw-sql/raw-queries#using-variables
